@@ -1,3 +1,4 @@
+# Data Validation & Tracking Dashboard
 Overview:
 This project simulates a real-world data entry workflow for processing customer orders.
 It demonstrates accurate data intake, automated validation, error detection, and reporting —
